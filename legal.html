@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terms and privacy · Octa</title>
+    <script>
+      try {
+        if (localStorage.getItem("octa-theme") === "light")
+          document.documentElement.dataset.theme = "light";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="/assets/icon.png" />
+  </head>
+  <body>
+    <main class="policies">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="Octa home" width="108" height="44" />
+      </a>
+      <h1>Terms and privacy</h1>
+      <p>{{OPERATOR}} operates this Octa service.</p>
+      <nav aria-label="On this page">
+        <a href="#terms">Terms of use</a>
+        <a href="#privacy">Privacy notice</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <section id="terms">
+        <h2>Terms of use</h2>
+        <p>
+          By creating an account, you agree to use Octa for lawful study and
+          note-taking. Keep your password private. Respect your school’s rules
+          on recordings, academic integrity and the use of AI.
+        </p>
+        <h3>Your material</h3>
+        <p>
+          You keep your rights to your material and notes. Only add content you
+          have permission to use and share with the services described below.
+          Get permission before recording others. You allow us to process, store
+          and display your content as needed to provide Octa to you.
+        </p>
+        <h3>Using Octa</h3>
+        <p>
+          Check generated text, transcriptions, answers and diagrams against
+          your sources. They can contain mistakes. Keep your own copies of
+          important material.
+        </p>
+        <p>
+          Don’t try to access someone else’s account, evade usage limits,
+          disrupt the service or resell access. We may restrict access to
+          prevent abuse or protect other users. Features and availability can
+          change. These terms do not limit rights that the law guarantees you.
+        </p>
+      </section>
+      <section id="privacy">
+        <h2>Privacy notice</h2>
+        <h3>Your account and notebook</h3>
+        <p>
+          We store your name, email and a salted password hash to manage access.
+          Your notebook stores courses, notes, source names and excerpts,
+          relative folder paths, diagrams and practice questions. We process
+          uploads temporarily. The notebook keeps the resulting content rather
+          than copies of the original files or recordings.
+        </p>
+        <h3>When OpenAI receives material</h3>
+        <p>
+          To create study notes and practice, Octa sends source text, file names
+          and locations within your material, and any requested note title to
+          OpenAI. Images, slide graphics, scanned pages and recordings may go to
+          OpenAI for reading or transcription even when you only save the
+          extracted text. If you just type or paste text and choose “Save text
+          only”, Octa skips OpenAI.
+        </p>
+        <p>
+          Avoid adding sensitive information. OpenAI processes data under its
+          <a
+            href="https://platform.openai.com/docs/guides/your-data"
+            rel="noreferrer"
+            >API data policies</a
+          >. Provider retention periods can differ from ours.
+        </p>
+        <h3>Cookies and security</h3>
+        <p>
+          A session cookie keeps you signed in for up to 14 days. Your browser
+          remembers your theme. To limit abuse, Octa temporarily uses your IP
+          address for sign-in checks and counts AI requests by account and time.
+          Hosting logs may include IP addresses and request paths.
+        </p>
+        <h3>Access and deletion</h3>
+        <p>
+          You can edit and download your notes in Octa. We keep your account and
+          notebook until you delete them. Choose “Delete account” in the account
+          menu to remove them from the active database and end all sessions.
+          This leaves anonymous request counts, copies you downloaded and any
+          separate logs or backups subject to their own retention periods.
+        </p>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          For help, corrections or privacy requests, reach out to the operator.
+        </p>
+        <p>{{CONTACT}}</p>
+      </section>
+    </main>
+  </body>
+</html>
